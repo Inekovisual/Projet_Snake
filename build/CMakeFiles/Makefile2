@@ -64,19 +64,41 @@ CMAKE_BINARY_DIR = /Users/shibori/Downloads/Codage/Projet_Snake/build
 
 # The main recursive "all" target.
 all: CMakeFiles/Projet_Snake.dir/all
+all: _deps/terminal_ctrl-build/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/Projet_Snake.dir/codegen
+codegen: _deps/terminal_ctrl-build/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
-preinstall:
+preinstall: _deps/terminal_ctrl-build/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/Projet_Snake.dir/clean
+clean: _deps/terminal_ctrl-build/clean
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory _deps/terminal_ctrl-build
+
+# Recursive "all" directory target.
+_deps/terminal_ctrl-build/all:
+.PHONY : _deps/terminal_ctrl-build/all
+
+# Recursive "codegen" directory target.
+_deps/terminal_ctrl-build/codegen:
+.PHONY : _deps/terminal_ctrl-build/codegen
+
+# Recursive "preinstall" directory target.
+_deps/terminal_ctrl-build/preinstall:
+.PHONY : _deps/terminal_ctrl-build/preinstall
+
+# Recursive "clean" directory target.
+_deps/terminal_ctrl-build/clean:
+.PHONY : _deps/terminal_ctrl-build/clean
 
 #=============================================================================
 # Target rules for target CMakeFiles/Projet_Snake.dir
@@ -85,12 +107,12 @@ clean: CMakeFiles/Projet_Snake.dir/clean
 CMakeFiles/Projet_Snake.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles --progress-num=1,2,3 "Built target Projet_Snake"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target Projet_Snake"
 .PHONY : CMakeFiles/Projet_Snake.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/Projet_Snake.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Projet_Snake.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles 0
 .PHONY : CMakeFiles/Projet_Snake.dir/rule
@@ -102,7 +124,7 @@ Projet_Snake: CMakeFiles/Projet_Snake.dir/rule
 # codegen rule for target.
 CMakeFiles/Projet_Snake.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target Projet_Snake"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles --progress-num=1,2,3,4,5 "Finished codegen for target Projet_Snake"
 .PHONY : CMakeFiles/Projet_Snake.dir/codegen
 
 # clean rule for target.

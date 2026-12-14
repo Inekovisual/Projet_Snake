@@ -8,6 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/Users/shibori/Downloads/Codage/Projet_Snake/src/Food.cpp" "CMakeFiles/Projet_Snake.dir/src/Food.cpp.o" "gcc" "CMakeFiles/Projet_Snake.dir/src/Food.cpp.o.d"
+  "/Users/shibori/Downloads/Codage/Projet_Snake/src/Grill.cpp" "CMakeFiles/Projet_Snake.dir/src/Grill.cpp.o" "gcc" "CMakeFiles/Projet_Snake.dir/src/Grill.cpp.o.d"
   "/Users/shibori/Downloads/Codage/Projet_Snake/src/Snake.cpp" "CMakeFiles/Projet_Snake.dir/src/Snake.cpp.o" "gcc" "CMakeFiles/Projet_Snake.dir/src/Snake.cpp.o.d"
   "/Users/shibori/Downloads/Codage/Projet_Snake/src/main.cpp" "CMakeFiles/Projet_Snake.dir/src/main.cpp.o" "gcc" "CMakeFiles/Projet_Snake.dir/src/main.cpp.o.d"
   )

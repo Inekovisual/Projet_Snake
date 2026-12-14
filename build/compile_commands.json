@@ -1,14 +1,26 @@
 [
 {
   "directory": "/Users/shibori/Downloads/Codage/Projet_Snake/build",
-  "command": "/usr/bin/clang++   -g -std=gnu++17 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/main.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/main.cpp",
+  "command": "/usr/bin/clang++  -I/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-src/include/terminal_ctrl -g -std=gnu++20 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/main.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/main.cpp",
   "file": "/Users/shibori/Downloads/Codage/Projet_Snake/src/main.cpp",
   "output": "CMakeFiles/Projet_Snake.dir/src/main.cpp.o"
 },
 {
   "directory": "/Users/shibori/Downloads/Codage/Projet_Snake/build",
-  "command": "/usr/bin/clang++   -g -std=gnu++17 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/Snake.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/Snake.cpp",
+  "command": "/usr/bin/clang++  -I/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-src/include/terminal_ctrl -g -std=gnu++20 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/Snake.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/Snake.cpp",
   "file": "/Users/shibori/Downloads/Codage/Projet_Snake/src/Snake.cpp",
   "output": "CMakeFiles/Projet_Snake.dir/src/Snake.cpp.o"
+},
+{
+  "directory": "/Users/shibori/Downloads/Codage/Projet_Snake/build",
+  "command": "/usr/bin/clang++  -I/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-src/include/terminal_ctrl -g -std=gnu++20 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/Grill.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/Grill.cpp",
+  "file": "/Users/shibori/Downloads/Codage/Projet_Snake/src/Grill.cpp",
+  "output": "CMakeFiles/Projet_Snake.dir/src/Grill.cpp.o"
+},
+{
+  "directory": "/Users/shibori/Downloads/Codage/Projet_Snake/build",
+  "command": "/usr/bin/clang++  -I/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-src/include/terminal_ctrl -g -std=gnu++20 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/Food.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/Food.cpp",
+  "file": "/Users/shibori/Downloads/Codage/Projet_Snake/src/Food.cpp",
+  "output": "CMakeFiles/Projet_Snake.dir/src/Food.cpp.o"
 }
 ]

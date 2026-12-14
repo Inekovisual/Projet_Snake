@@ -129,6 +129,54 @@ Projet_Snake/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/build
 .PHONY : Projet_Snake/fast
 
+src/Food.o: src/Food.cpp.o
+.PHONY : src/Food.o
+
+# target to build an object file
+src/Food.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Food.cpp.o
+.PHONY : src/Food.cpp.o
+
+src/Food.i: src/Food.cpp.i
+.PHONY : src/Food.i
+
+# target to preprocess a source file
+src/Food.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Food.cpp.i
+.PHONY : src/Food.cpp.i
+
+src/Food.s: src/Food.cpp.s
+.PHONY : src/Food.s
+
+# target to generate assembly for a file
+src/Food.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Food.cpp.s
+.PHONY : src/Food.cpp.s
+
+src/Grill.o: src/Grill.cpp.o
+.PHONY : src/Grill.o
+
+# target to build an object file
+src/Grill.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Grill.cpp.o
+.PHONY : src/Grill.cpp.o
+
+src/Grill.i: src/Grill.cpp.i
+.PHONY : src/Grill.i
+
+# target to preprocess a source file
+src/Grill.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Grill.cpp.i
+.PHONY : src/Grill.cpp.i
+
+src/Grill.s: src/Grill.cpp.s
+.PHONY : src/Grill.s
+
+# target to generate assembly for a file
+src/Grill.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Grill.cpp.s
+.PHONY : src/Grill.cpp.s
+
 src/Snake.o: src/Snake.cpp.o
 .PHONY : src/Snake.o
 
@@ -186,6 +234,12 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... Projet_Snake"
+	@echo "... src/Food.o"
+	@echo "... src/Food.i"
+	@echo "... src/Food.s"
+	@echo "... src/Grill.o"
+	@echo "... src/Grill.i"
+	@echo "... src/Grill.s"
 	@echo "... src/Snake.o"
 	@echo "... src/Snake.i"
 	@echo "... src/Snake.s"

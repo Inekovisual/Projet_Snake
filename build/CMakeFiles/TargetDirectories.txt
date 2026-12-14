@@ -1,3 +1,5 @@
 /Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles/Projet_Snake.dir
 /Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles/edit_cache.dir
 /Users/shibori/Downloads/Codage/Projet_Snake/build/CMakeFiles/rebuild_cache.dir
+/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-build/CMakeFiles/edit_cache.dir
+/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-build/CMakeFiles/rebuild_cache.dir

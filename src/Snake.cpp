@@ -44,3 +44,15 @@ void Snake::changeDirection(direction newDirection)
         break;
     }
 };
+
+bool Snake::isBody(int x, int y)
+{
+    for (int i = 0; i < length; i++)
+    {
+        if (body[i][0] == x && body[i][1] == y)
+        {
+            return true;
+        }
+    }
+    return false;
+};

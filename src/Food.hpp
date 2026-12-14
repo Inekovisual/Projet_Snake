@@ -1,14 +1,11 @@
-#include "position.hpp"
+#include "Grill.hpp"
+#include "Snake.hpp"
 
 struct Food
 {
     int x;
     int y;
 
-    void spawn_food(Position &food, const Grill &grill, const Snake &snake)
-    {
-        // placer la nourriture sur une case vide et aléatoire
-        food.x = rand() % (grill.width - 2) + 1;
-        food.y = rand() % (grill.height - 2) + 1;
-    };
+    void spawn_food(Food &food, Grill &grill);
+    void eat_food(Snake &snake, Food &food, Grill &grill);
 };

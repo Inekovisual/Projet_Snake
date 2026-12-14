@@ -1,7 +1,8 @@
 {
 	"InstallScripts" : 
 	[
-		"/Users/shibori/Downloads/Codage/Projet_Snake/build/cmake_install.cmake"
+		"/Users/shibori/Downloads/Codage/Projet_Snake/build/cmake_install.cmake",
+		"/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

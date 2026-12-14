@@ -1,3 +1,4 @@
+#pragma once
 #include "position.hpp"
 
 struct Snake
@@ -20,4 +21,5 @@ struct Snake
     void start();
     void move();
     void changeDirection(direction newDirection);
+    bool isBody(int x, int y);
 };

@@ -1,4 +1,8 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/Projet_Snake.dir/src/Food.cpp.o"
+  "CMakeFiles/Projet_Snake.dir/src/Food.cpp.o.d"
+  "CMakeFiles/Projet_Snake.dir/src/Grill.cpp.o"
+  "CMakeFiles/Projet_Snake.dir/src/Grill.cpp.o.d"
   "CMakeFiles/Projet_Snake.dir/src/Snake.cpp.o"
   "CMakeFiles/Projet_Snake.dir/src/Snake.cpp.o.d"
   "CMakeFiles/Projet_Snake.dir/src/main.cpp.o"
