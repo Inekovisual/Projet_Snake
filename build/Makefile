@@ -129,6 +129,30 @@ Projet_Snake/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/build
 .PHONY : Projet_Snake/fast
 
+src/Enemy.o: src/Enemy.cpp.o
+.PHONY : src/Enemy.o
+
+# target to build an object file
+src/Enemy.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Enemy.cpp.o
+.PHONY : src/Enemy.cpp.o
+
+src/Enemy.i: src/Enemy.cpp.i
+.PHONY : src/Enemy.i
+
+# target to preprocess a source file
+src/Enemy.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Enemy.cpp.i
+.PHONY : src/Enemy.cpp.i
+
+src/Enemy.s: src/Enemy.cpp.s
+.PHONY : src/Enemy.s
+
+# target to generate assembly for a file
+src/Enemy.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Projet_Snake.dir/build.make CMakeFiles/Projet_Snake.dir/src/Enemy.cpp.s
+.PHONY : src/Enemy.cpp.s
+
 src/Food.o: src/Food.cpp.o
 .PHONY : src/Food.o
 
@@ -234,6 +258,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... Projet_Snake"
+	@echo "... src/Enemy.o"
+	@echo "... src/Enemy.i"
+	@echo "... src/Enemy.s"
 	@echo "... src/Food.o"
 	@echo "... src/Food.i"
 	@echo "... src/Food.s"

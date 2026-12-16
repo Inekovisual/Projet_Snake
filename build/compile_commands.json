@@ -22,5 +22,11 @@
   "command": "/usr/bin/clang++  -I/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-src/include/terminal_ctrl -g -std=gnu++20 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/Food.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/Food.cpp",
   "file": "/Users/shibori/Downloads/Codage/Projet_Snake/src/Food.cpp",
   "output": "CMakeFiles/Projet_Snake.dir/src/Food.cpp.o"
+},
+{
+  "directory": "/Users/shibori/Downloads/Codage/Projet_Snake/build",
+  "command": "/usr/bin/clang++  -I/Users/shibori/Downloads/Codage/Projet_Snake/build/_deps/terminal_ctrl-src/include/terminal_ctrl -g -std=gnu++20 -arch arm64 -o CMakeFiles/Projet_Snake.dir/src/Enemy.cpp.o -c /Users/shibori/Downloads/Codage/Projet_Snake/src/Enemy.cpp",
+  "file": "/Users/shibori/Downloads/Codage/Projet_Snake/src/Enemy.cpp",
+  "output": "CMakeFiles/Projet_Snake.dir/src/Enemy.cpp.o"
 }
 ]

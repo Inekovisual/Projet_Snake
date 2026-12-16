@@ -1,9 +1,10 @@
 #pragma once
 #include "position.hpp"
+#include "Grill.hpp"
 
 struct Snake
 {
-    int body[5][2]; // liste des positions occupées par le corps du serpent
+    int body[100][2]; // liste des positions occupées par le corps du serpent
     int length;     // la longueur du serpent
     int score;      // le score du joueur
 
@@ -15,10 +16,10 @@ struct Snake
         RIGHT
     };
 
-    direction dir = direction::RIGHT;
-    Position head = {body[0][0], body[0][1]}; // la position de la tête du serpent
+    direction startDirection; // la direction de départ du serpent
+    Position head; // la position de la tete du serpent
 
-    void start();
+    void start(Grill &grill);
     void move();
     void changeDirection(direction newDirection);
     bool isBody(int x, int y);
