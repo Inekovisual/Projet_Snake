@@ -1,25 +1,29 @@
 #include "Enemy.hpp"
 #include <cstdlib>
 
-void Enemy::spawn_enemy(Grill &grill, Snake &snake, Enemy &enemy)
+void Enemy::spawn_enemy(Grill &grill, Snake &snake, Enemy &enemy, Food &food)
 {
     enemy.x = std::rand() % (grill.width - 2) + 1;
     enemy.y = std::rand() % (grill.height - 2) + 1;
 
     if (grill.isWall(enemy.x, enemy.y))
     {
-        spawn_enemy(grill, snake, enemy);
+        spawn_enemy(grill, snake, enemy, food);
     }
     else if (snake.isBody(enemy.x, enemy.y))
     {
-        spawn_enemy(grill, snake, enemy);
+        spawn_enemy(grill, snake, enemy, food);
+    }
+    else if (enemy.x == food.x && enemy.y == food.y)
+    {
+        spawn_enemy(grill, snake, enemy, food);
     }
 };
 
 void Enemy::move(Snake &snake)
 {
     waitCounter++;
-    if (waitCounter < 3)
+    if (waitCounter < speed)
     {
         return;
     }

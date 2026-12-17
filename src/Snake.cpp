@@ -33,16 +33,16 @@ void Snake::move()
     switch (startDirection)
     {
     case direction::UP:
-        head.y--;
-        break;
-    case direction::DOWN:
-        head.y++;
-        break;
-    case direction::LEFT:
         head.x--;
         break;
-    case direction::RIGHT:
+    case direction::DOWN:
         head.x++;
+        break;
+    case direction::LEFT:
+        head.y--;
+        break;
+    case direction::RIGHT:
+        head.y++;
         break;
     }
 };

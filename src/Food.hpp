@@ -1,3 +1,4 @@
+#pragma once
 #include "Grill.hpp"
 #include "Snake.hpp"
 

@@ -4,6 +4,7 @@ CMakeFiles/Projet_Snake.dir/src/Enemy.cpp.o: \
   /Users/shibori/Downloads/Codage/Projet_Snake/src/Snake.hpp \
   /Users/shibori/Downloads/Codage/Projet_Snake/src/position.hpp \
   /Users/shibori/Downloads/Codage/Projet_Snake/src/Grill.hpp \
+  /Users/shibori/Downloads/Codage/Projet_Snake/src/Food.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdlib \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \

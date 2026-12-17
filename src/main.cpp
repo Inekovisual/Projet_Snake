@@ -114,7 +114,7 @@ void start_menu(Grill &grill)
     }
 };
 
-void start_level(Grill &grill)
+int start_level(Grill &grill, Enemy &enemy)
 {
     std::cout << "Choisissez le niveau :" << std::endl;
     std::cout << "1.Niveau 1 - Debutant" << std::endl;
@@ -131,7 +131,27 @@ void start_level(Grill &grill)
         start_menu(grill);
     }
 
+    int speed;
+
+    switch (choice)
+    {
+    case 1:
+        speed = 250;
+        enemy.speed = 4;
+        break;
+
+    case 2:
+        speed = 200;
+        enemy.speed = 3;
+        break;
+    case 3:
+        speed = 150;
+        enemy.speed = 2;
+        break;
+    }
+
     grill.wall();
+    return speed;
 };
 
 void move_snake()
@@ -153,86 +173,110 @@ void move_snake()
 
 int main()
 {
+    bool replay{true};
 
-    Grill grill;
-    start_menu(grill);
-    start_level(grill);
-
-    Snake snake;
-    snake.start(grill);
-
-    Food food;
-    food.spawn_food(food, grill, snake);
-
-    Enemy enemy;
-    enemy.spawn_enemy(grill, snake, enemy);
-
-    // Active le mode "raw" du terminal sous Linux et MacOS pour lire les touches sans appuyer sur Entrée. Sous Windows, ne fait rien car _getch() lit déjà les touches directement
-    // Ce mode raw est automatiquement désactivé à la fin du programme
-    terminal_ctrl::RawModeGuard raw_mode{};
-    terminal_ctrl::save_default_attributes();
-
-    // Cache le curseur pour éviter les clignotements pendant le redessin.
-    terminal_ctrl::set_cursor_visibility(false);
-
-    bool running{true};
-
-    while (running)
+    while (replay)
     {
-        // Efface l'écran et replace le curseur en haut à gauche
+        Grill grill;
+        start_menu(grill);
+
+        Snake snake;
+        snake.start(grill);
+
+        Food food;
+        food.spawn_food(food, grill, snake);
+
+        Enemy enemy;
+        enemy.spawn_enemy(grill, snake, enemy, food);
+
+        int speed = start_level(grill, enemy);
+
+        // Active le mode "raw" du terminal sous Linux et MacOS pour lire les touches sans appuyer sur Entrée. Sous Windows, ne fait rien car _getch() lit déjà les touches directement
+        // Ce mode raw est automatiquement désactivé à la fin du programme
+        terminal_ctrl::RawModeGuard raw_mode{};
+        terminal_ctrl::save_default_attributes();
+
+        // Cache le curseur pour éviter les clignotements pendant le redessin.
+        terminal_ctrl::set_cursor_visibility(false);
+
+        bool running{true};
+        bool paused{false};
+
+        while (running)
+        {
+            // Efface l'écran et replace le curseur en haut à gauche
+            terminal_ctrl::clear_screen();
+            terminal_ctrl::set_cursor_position(1, 1);
+
+            // std::cout << "Snake template\n";
+            // std::cout << "Appuyez sur Echap pour quitter\n";
+
+            // Vide toutes les touches en attente sans bloquer la boucle de jeu
+            while (std::optional<terminal_ctrl::KeyCode> const key{terminal_ctrl::get_key_non_blocking()})
+            {
+                if (*key == terminal_ctrl::KeyCode::KEY_ESCAPE)
+                {
+                    running = false;
+                }
+                else if (*key == terminal_ctrl::KeyCode::KEY_UP)
+                {
+                    snake.changeDirection(Snake::direction::UP);
+                }
+                else if (*key == terminal_ctrl::KeyCode::KEY_DOWN)
+                {
+                    snake.changeDirection(Snake::direction::DOWN);
+                }
+                else if (*key == terminal_ctrl::KeyCode::KEY_LEFT)
+                {
+                    snake.changeDirection(Snake::direction::LEFT);
+                }
+                else if (*key == terminal_ctrl::KeyCode::KEY_RIGHT)
+                {
+                    snake.changeDirection(Snake::direction::RIGHT);
+                }
+                else if (*key == terminal_ctrl::KeyCode::KEY_SPACE)
+                {
+                    paused = !paused;
+                }
+            }
+
+            if (!paused)
+            {
+                snake.move();
+                enemy.move(snake);
+                running = colision(snake, grill, food, enemy);
+
+                if (running == true)
+                {
+                    draw(grill, snake, food, enemy);
+                }
+            }
+            else
+            {
+                std::cout << "PAUSE (appuyez sur Espace pour reprendre)" << std::endl;
+            }
+
+            // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu
+            std::this_thread::sleep_for(std::chrono::milliseconds(speed));
+        }
+
+        terminal_ctrl::restore_default_attributes();
+        // Restaure le curseur et efface l'écran avant de quitter
+        terminal_ctrl::set_cursor_visibility(true);
         terminal_ctrl::clear_screen();
-        terminal_ctrl::set_cursor_position(1, 1);
 
-        // std::cout << "Snake template\n";
-        // std::cout << "Appuyez sur Echap pour quitter\n";
-
-        // Vide toutes les touches en attente sans bloquer la boucle de jeu
-        while (std::optional<terminal_ctrl::KeyCode> const key{terminal_ctrl::get_key_non_blocking()})
+        if (running == false)
         {
-            if (*key == terminal_ctrl::KeyCode::KEY_ESCAPE)
-            {
-                running = false;
-            }
-            else if (*key == terminal_ctrl::KeyCode::KEY_UP)
-            {
-                snake.changeDirection(Snake::direction::LEFT);
-            }
-            else if (*key == terminal_ctrl::KeyCode::KEY_DOWN)
-            {
-                snake.changeDirection(Snake::direction::RIGHT);
-            }
-            else if (*key == terminal_ctrl::KeyCode::KEY_LEFT)
-            {
-                snake.changeDirection(Snake::direction::UP);
-            }
-            else if (*key == terminal_ctrl::KeyCode::KEY_RIGHT)
-            {
-                snake.changeDirection(Snake::direction::DOWN);
-            }
+            game_over(snake);
         }
 
-        snake.move();
-        enemy.move(snake);
-        running = colision(snake, grill, food, enemy);
+        std::cout << "Appuyez sur 'r' pour rejouer : ";
+        int answer;
+        std::cin >> answer;
 
-        if (running == true)
+        if (answer != 'r' && answer != 'R')
         {
-            draw(grill, snake, food, enemy);
+            replay = false;
         }
-
-        // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu
-        std::this_thread::sleep_for(std::chrono::milliseconds(250));
     }
-
-    terminal_ctrl::restore_default_attributes();
-    // Restaure le curseur et efface l'écran avant de quitter
-    terminal_ctrl::set_cursor_visibility(true);
-    terminal_ctrl::clear_screen();
-
-    if (running == false)
-    {
-        game_over(snake);
-    }
-
-    return 0;
 };

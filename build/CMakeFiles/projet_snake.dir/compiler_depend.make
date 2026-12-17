@@ -79,6 +79,7 @@ CMakeFiles/Projet_Snake.dir/src/Enemy.cpp.o: /Users/shibori/Downloads/Codage/Pro
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/15.0.0/include/stdint.h \
   /Users/shibori/Downloads/Codage/Projet_Snake/src/Enemy.hpp \
+  /Users/shibori/Downloads/Codage/Projet_Snake/src/Food.hpp \
   /Users/shibori/Downloads/Codage/Projet_Snake/src/Grill.hpp \
   /Users/shibori/Downloads/Codage/Projet_Snake/src/Snake.hpp \
   /Users/shibori/Downloads/Codage/Projet_Snake/src/position.hpp
@@ -3549,6 +3550,10 @@ _deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/back_insert_iterator.h:
 
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int8_t.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/in_out_out_result.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_extent.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/ranges_upper_bound.h:
@@ -3570,10 +3575,6 @@ _deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp:
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/transform.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int8_t.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/in_out_out_result.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/ranges_search.h:
 
