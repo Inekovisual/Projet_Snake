@@ -1,5 +1,9 @@
 # Projet Snake (C++)
 
+## Exécution du programme
+
+Pendant la partie, les touches fléchées permettent de diriger le serpent, la touche **Espace** (`Space`) permet de mettre le jeu en pause (ou de reprendre), et la touche **r** permet de relancer une partie.
+
 ## Organisation du code et choix d'implémentation
 
 Le projet est découpé par responsabilités pour éviter d'avoir toute la logique dans un seul fichier :
@@ -11,9 +15,12 @@ Le projet est découpé par responsabilités pour éviter d'avoir toute la logiq
 
 ## Fonctionnalités supplémentaires
 
-- Un ennemi qui apparaît en jeu et cherche à rejoindre la tête du serpent.
-- Un choix aléatoire de l'axe (`x` ou `y`) à chaque tour de déplacement de l'ennemi : au lieu de se rapprocher toujours sur le même axe, il tire un axe au hasard à chaque pas, ce qui laisse plus de liberté au joueur pour s'échapper.
-- Un compteur d'attente (`waitCounter`) dans le déplacement de l'ennemi afin qu'il avance moins vite que le serpent et que le jeu reste jouable.
+- Niveaux de difficulté et vitesse dynamique (`start_level`) : au lancement, le joueur choisit entre trois niveaux (Débutant, Intermédiaire, Avancé). Ce choix ajuste le temps de pause entre chaque frame (`speed`) ainsi que la cadence de déplacement de l'ennemi (`enemy.speed`).
+- Pause en cours de partie : un état de pause permet de suspendre temporairement le déplacement du serpent et de l'ennemi ainsi que le rafraîchissement actif de la partie, puis de reprendre sans perdre la progression en cours.
+- Ennemi mobile poursuivant le serpent : l'ennemi apparaît en jeu et se dirige vers la tête du serpent.
+- Choix aléatoire de l'axe (`x` ou `y`) à chaque tour de déplacement de l'ennemi : au lieu de se rapprocher toujours sur le même axe, il tire un axe au hasard à chaque pas, ce qui laisse plus de liberté au joueur pour s'échapper.
+- Cadence ralentie (`waitCounter` et `enemy.speed`) : un compteur d'attente fait patienter l'ennemi entre deux déplacements selon le niveau choisi pour garder la partie jouable.
+- Relance d'une partie après Game Over : possibilité de recommencer une nouvelle partie sans avoir à relancer l'exécutable dans le terminal.
 
 ## Bilan : problèmes rencontrés et solutions
 
